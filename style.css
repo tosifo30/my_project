@@ -1,0 +1,434 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-image: url(images/bg.png);
+    max-width: 100%;
+    height: 100vh;
+    /* background-color: antiquewhite; */
+    background-size: cover;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header nav{
+    display: inline-block;
+    padding: 7px 30px;
+    /* border: 1px solid black; */
+}
+
+header nav:hover{
+    background-color: black;
+    border-radius: 8px;
+    
+
+}
+
+header nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+     text-transform: uppercase;
+}
+
+
+
+.search{
+    width: 40px;
+    height: 40px;
+    background-color: aliceblue;
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 6px;
+}
+
+.menu-btn{
+    display: none;
+}
+.menu{
+    display: none;
+}
+#toggle{
+    display: none;
+}
+
+/* text_1 start */
+
+.text_1{
+    width: 20%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: aliceblue;
+    margin-top: 200px;
+    margin-left: 200px;
+}
+.text_1 button{
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+/* main_1 start */
+
+.main_1{
+    width: 100%;
+    height: 150px;
+    background-color: antiquewhite;
+    /* align-items: center; */
+    
+}
+
+.card_div{
+    display: flex;
+    width: 50%;
+    height: 150px;
+    margin: auto;
+    justify-content:space-between;
+    align-items: center;
+    
+
+}
+
+.card_div figcaption{
+    font-size: 18px;
+}
+
+/* main_2 start */
+
+.main_2{
+    width: 100%;
+    height: 120px;
+    color: rgb(93, 76, 54);
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+/* main_3 start */
+
+
+.main_3{
+    width: 80%;
+    height: fit-content;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    row-gap: 30px;
+
+}
+
+.card_area{
+    width: 250px;
+    height: 400px;
+    border: 1px solid black;
+    padding: 4px;
+    border-radius: 10px;
+    background-color: rgb(249, 248, 247);
+    position: relative;
+    transition: all;
+
+}
+.card_area:hover{
+    transform: translateY(-15px);
+    box-shadow: 3px 3px rgb(209, 205, 205);
+}
+
+
+.card_area img{
+    width: 100%;
+    
+}
+.card_area div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.card_area div button{
+    padding: 7px 20px;
+    background-color: rgb(77, 60, 34);
+    color: aliceblue;
+    border-radius: 10px;
+
+}
+
+.heart{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* main_4 start */
+.main_4{
+    width: 100%;
+    height: 40vh;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+
+}
+
+.main_4 img{
+    height: 100%;
+
+}
+
+.main_4 .two{
+    width: 20%;
+    align-self: center;
+}
+
+.main_4 .two button{
+    padding: 7px 40px;
+    background-color: black;
+    color: aliceblue;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+/* main-5 */
+
+.main_5{
+    width: 75%;
+    height: 30vh;
+    margin: auto;
+    margin-top: 50px;
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    justify-content: space-between
+
+}
+
+.main_5 div{
+    width: 25%;
+    height: 90%;
+    transition: all;
+
+}
+
+.main_5 div img:hover{
+    transform: translateY(-10px);
+}
+
+/* main_6 end */
+
+.main_6{
+    max-width: 100%;
+    height: 30vh;
+    display: flex;
+    
+    margin-top: 40px;
+    background-color: antiquewhite;
+    justify-content: space-between;
+}
+
+.main_6 img{
+    height: 100%;
+
+}
+
+
+
+.main_6 .two{
+    width: 30%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-self: center;
+}
+
+.main_6 .two input{
+    padding: 7px 60px;
+    border-radius: 8px;
+    border: none;
+}
+
+.main_6 .two button{
+    padding: 7px 30px;
+    border-radius: 8px;
+    background-color: rgb(33, 17, 1, 6);
+    color: aliceblue;
+}
+
+.main_6 .two input:focus{
+    outline-color: blue;
+}
+
+/* footer start */
+
+
+footer{
+    height: 30vh;
+    background-color: rgb(33, 17, 1, 6);
+    color: aliceblue;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+footer nav{
+    margin-top: 20px;
+    padding: 5px 10px;
+}
+
+.social{
+    text-align: center;
+}
+
+footer nav:hover{
+    background-color: #fff;
+    border-radius: 10px;
+    color: black;
+
+}
+
+button:hover{
+    transform: scale(1.05);
+}
+
+
+
+@media screen and (max-width:600px) {
+
+    .nav{
+        display: none;
+
+    }
+ 
+
+label{
+    font-size: 30px;
+    color: #fff;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #fff;
+    padding: 7px 30px;
+    margin-top: 10px;
+}
+.menu a:hover{
+    background-color: #fff;
+    color: black;
+}
+
+/* hide checkbox */
+#toggle {
+    display: none;
+}
+
+/* hamburger button */
+.menu-btn {
+    /* width: 60px; */
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+
+
+
+.menu {
+    width: 30%;
+    height: 250px;
+    background-color: rgb(1, 1, 1);
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+    position: absolute;
+    top: 0px;
+    left: 10px;
+
+}
+
+/* toggle menu */
+#toggle:checked + .menu-btn + .menu {
+    display: flex;
+}
+
+
+
+
+
+
+
+    .text_1{
+        width: 90%;
+        margin-left: 20px;
+        margin-top: 150px;
+    }
+
+    .card_div{
+        width: 100%;
+    }
+
+    .container{
+        width: 100%;
+    }
+
+
+
+
+    .main_3{
+        width: 100%;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .main_5{
+        width: 100%;
+        height: fit-content;
+        grid-template-columns: 1fr;
+        padding-left: 100px;
+    }
+
+    .main_4{
+        width: 100%;
+        height: 20vh;
+    }
+
+    .main_4 .two{
+        width: 30%;
+        display: none;
+    }
+
+    .main_6{
+        height: 20vh;
+    }
+
+    .main_6 .two{
+        display: none;
+    }
+    footer{
+        grid-template-columns: 1fr;
+        height: fit-content;
+        gap: 30px;
+    }
+
+    .social{
+        margin: 0;
+        margin-top: 30px;
+    }
+
+
+    
+}
